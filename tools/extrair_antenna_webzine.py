@@ -8,8 +8,8 @@ import subprocess
 import sys
 from pathlib import Path
 
-SRC = Path("/run/media/rodrigo/B9A7D66C46B9B631/Projects/revistas/Antenna 2020")
-OUT = Path("/run/media/rodrigo/B9A7D66C46B9B631/Projects/Indices_revistas_de_eletronica/Indices/Antenna 2020.csv")
+SRC = Path("/mnt/dados/Projects/revistas/Antenna 2020")
+OUT = Path("/mnt/dados/Projects/Indices_revistas_de_eletronica/Indices/Antenna 2020.csv")
 HDR = ["Artigo:", "Autor:", "Página", "Edição:", "Categoria:", "Componentes:", "Notas:", "Data:"]
 MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho",
          "agosto", "setembro", "outubro", "novembro", "dezembro"]

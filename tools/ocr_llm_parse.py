@@ -8,7 +8,7 @@ Uso:
     python3 tools/ocr_llm_parse.py "revista.pdf" 5 6 7 --out /tmp/saida.tsv
 
 Pré-requisito: servidor Ollama rodando em localhost:11434 com um modelo
-puxado (ex.: `ollama pull qwen2.5:7b-instruct`). Ver docs/... ou o README
+puxado (ex.: `ollama pull qwen2.5:7b`). Ver docs/... ou o README
 de tools/ pra como subir o Ollama sem systemd/sudo.
 
 Saída: TSV Título<TAB>Categoria<TAB>Página (Categoria vazia se a página não
@@ -27,7 +27,7 @@ from pathlib import Path
 from PIL import Image, ImageOps
 
 OLLAMA_URL = "http://localhost:11434/api/generate"
-MODEL = "qwen2.5:7b-instruct"
+MODEL = "qwen2.5:7b"
 
 CATEGORY_HEADERS = {
     "circuitos": "Circuitos",

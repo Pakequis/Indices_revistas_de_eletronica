@@ -70,7 +70,7 @@ um LLM local (Ollama, sem gastar tokens de API) pra separar
 título/página e detectar categoria pelos cabeçalhos de seção.
 
 Requer o servidor Ollama no ar (`localhost:11434`) com o modelo
-`qwen2.5:7b-instruct` já baixado — ver a instalação em modo usuário
+`qwen2.5:7b` já baixado — ver a instalação em modo usuário
 (sem sudo/systemd) descrita na memória do projeto ou reinstalar com o
 script de instalação padrão do Ollama caso a máquina tenha mudado.
 

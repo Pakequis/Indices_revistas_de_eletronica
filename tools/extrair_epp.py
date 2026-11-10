@@ -12,7 +12,7 @@ Fluxo (100% local, sem API):
   1. pdftoppm renderiza as páginas (se ainda não existirem).
   2. tesseract (por) faz OCR de cada página.
   3. heurística acha as páginas que ABREM artigo (tarja + linha de título).
-  4. qwen2.5vl:3b (Ollama local) só entra como desempate quando a tarja
+  4. qwen3.5:4b (Ollama local) só entra como desempate quando a tarja
      aparece mas o título não saiu legível no OCR.
   5. numeração impressa pela régua contínua da coleção:
      fascículo N  ->  primeira página de conteúdo = 20*N - 11.
@@ -109,7 +109,7 @@ def vlm_title(png_crop):
         "não tiver um título grande (página de continuação)>"
     )
     r = subprocess.run(
-        [OLLAMA, "run", "qwen2.5vl:3b", prompt, png_crop],
+        [OLLAMA, "run", "--think=false", "qwen3.5:4b", prompt, png_crop],
         capture_output=True, text=True,
     )
     m = re.search(r"TITULO\s*=\s*(.+)", r.stdout, re.I)
