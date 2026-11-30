@@ -9,9 +9,9 @@ Organizado por Rodrigo Feliciano - [www.pakequis.com.br](http://www.pakequis.com
 
 | Métrica | Quantidade |
 | --- | --- |
-| Títulos indexados | 51 |
-| Edições indexadas | 2.727 |
-| Artigos indexados | 54.834 |
+| Títulos indexados | 52 |
+| Edições indexadas | 2.730 |
+| Artigos indexados | 54.866 |
 
 
 - Arquivos .CSV podem ser abertos e editados no Open Office Calc (ou no Excel, tomando cuidado com os delimitadores). 
